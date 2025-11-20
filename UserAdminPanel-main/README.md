@@ -25,7 +25,7 @@ UserAdminPanel is a simple CRUD application for user management. It allows you t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Dhritiman1511/UserAdminPanel.git
+   git clone https://github.com/siulidebbarma/UserAdminPanel.git
    ```
 
 2. Navigate to the project directory:
